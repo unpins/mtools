@@ -53,6 +53,7 @@
     lib.mkStandaloneFlake {
       inherit self;
       name = "mtools";
+      license = "GPL-3.0-or-later";
       binName = "mtools";
       # mtools is portable C (FAT image I/O over plain files); macOS builds and
       # runs. charsetConv.c's iconv on darwin is resolved by nix-lib. NOT linuxOnly.
