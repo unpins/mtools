@@ -36,8 +36,8 @@
       # man pages are installed and withMan would embed them.
       noFloppydMan = drv: drv.overrideAttrs (o: {
         postInstall = (o.postInstall or "") + ''
-          for out in $outputs; do
-            rm -f "''${!out}"/share/man/man1/floppyd*.1*
+          for o in $outputs; do
+            rm -f "''${!o}"/share/man/man1/floppyd*.1*
           done
         '';
       });
